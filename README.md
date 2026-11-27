@@ -25,8 +25,8 @@
 
 
 - Senior General Member at **East West University Computer Programming Club (EWUCoPC)**
-- General Member at **East West University Cyber Security Club (EWUCSC)**
-- General Member at **East West University Robotics Club (EWURC)**
+- CTF Player and Senior General Member at **East West University Cyber Security Club (EWUCSC)**
+- Firefighter robot,Robosoccer team member and Organizer at **East West University Robotics Club (EWURC)**
 - General Member at **East West University Esports Community (EWUESPC)**
 - Student Member at **IEEE Computer Society, IEEE EWU Student Branch**
 - Student Member at **IEEE Robotics and Automation Society, IEEE EWU Student Branch**
