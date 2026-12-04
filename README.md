@@ -225,6 +225,7 @@
 <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Kazi-Nazmus-Shakib&theme=algolia" alt="Kazi-Nazmus-Shakib" /></a>
 </p>
 
+[![GitIQ Player Card](https://gitiq.vercel.app/api/card/Kazi-Nazmus-Shakib?type=player)](https://gitiq.vercel.app/player-card/Kazi-Nazmus-Shakib)
 
 [![An image of @kazinazmusshakib's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/kazinazmusshakib)](https://holopin.io/@kazinazmusshakib)
 
