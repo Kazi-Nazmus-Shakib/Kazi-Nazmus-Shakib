@@ -18,50 +18,15 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Kazi-Nazmus-Shakib&label=Profile%20views&color=0e75b6&style=flat" alt="Kazi-Nazmus_shakib" /> 
 </p>
 
-<h2 align="left">Leadership & Communities 👥</h2>
-
-- Campus Lead at **Cursor**
-- Campus Crew at **HackerRank**
-- Student Expert at **Postman API**
-- Campus Ambassador at **PUBG Mobile Bangladesh**
-
-
-- Student Developer at **Nvidia 6G Developer Program**
-
-
-
-- Senior General Member at **East West University Computer Programming Club (EWUCoPC)**
-- CTF Player and Senior General Member at **East West University Cyber Security Club (EWUCSC)**
-- Fire Fighter robot, RoboSoccer team member and Event Organizer at **East West University Robotics Club (EWURC)**
-- Student Member at **Association for Computing Machinery (ACM)**
-- Student Member at **IEEE Computer Society, IEEE EWU Student Branch**
-- Student Member at **IEEE Robotics and Automation Society, IEEE EWU Student Branch**
 
 
 
 
-<h2 align="left">Honours and Acheivements🏆🏅</h2>
-
-- Got **2nd place (Team name- Astro STAR'S)** for Space Leadership Program - NASA DAY 2026 conducted in East West University, Himalayan Space Center and Robotech Valley  
-
-
--  East West University Intra-University Programming Contest Summer-2025 (Freshman Catagory)
-- East West University (EWU) Science unit admission test Summer-2025
-  <br>(Ranked in the top **10**, got selected for **EWU CSE**)
-
-- Shahjalal University of Science and Technology (SUST) Science unit admission test 2023-2024
-<br>(Ranked in the top **0.38%** out of **57,273** applicants and got selected for **SUST CSE**)
-- Islamic University of Technology (IUT) Science unit admission test 2023-2024
-  <br>(Ranked **302**, got selected for **IUT CSE**)
 
 
 
-<h2 align="left">Events & Meetups </h2>
 
-- Campus Ambassador at SUST CSE Carnival 2026
 
-- Organizer at East West University National RoboFest 2026
-- Campus Ambassador and Participant at 1st Bangladesh Formula Student and Automotive Engineering Summit 2026 by Mist Blitz 🏎️🏁
 
 
 
@@ -104,6 +69,47 @@
 </p>
 <i> "Hang on to your dreams. The future is built on dreams." — Optimus Prime </i>
 
+<h2 align="left">Leadership & Communities 👥</h2>
+
+- Campus Lead at **Cursor**
+- Campus Crew at **HackerRank**
+- Student Expert at **Postman API**
+- Campus Ambassador at **PUBG Mobile Bangladesh**
+
+
+- Student Developer at **Nvidia 6G Developer Program**
+
+
+
+- Senior General Member at **East West University Computer Programming Club (EWUCoPC)**
+- CTF Player and Senior General Member at **East West University Cyber Security Club (EWUCSC)**
+- Fire Fighter robot, RoboSoccer team member and Event Organizer at **East West University Robotics Club (EWURC)**
+- Student Member at **Association for Computing Machinery (ACM)**
+- Student Member at **IEEE Computer Society, IEEE EWU Student Branch**
+- Student Member at **IEEE Robotics and Automation Society, IEEE EWU Student Branch**
+
+<h2 align="left">Honours and Acheivements🏆🏅</h2>
+
+- Got **2nd place (Team name- Astro STAR'S)** for Space Leadership Program - NASA DAY 2026 conducted in East West University, Himalayan Space Center and Robotech Valley  
+
+
+-  East West University Intra-University Programming Contest Summer-2025 (Freshman Catagory)
+- East West University (EWU) Science unit admission test Summer-2025
+  <br>(Ranked in the top **10**, got selected for **EWU CSE**)
+
+- Shahjalal University of Science and Technology (SUST) Science unit admission test 2023-2024
+<br>(Ranked in the top **0.38%** out of **57,273** applicants and got selected for **SUST CSE**)
+- Islamic University of Technology (IUT) Science unit admission test 2023-2024
+  <br>(Ranked **302**, got selected for **IUT CSE**)
+  
+
+<h2 align="left">Events & Meetups </h2>
+
+- Campus Ambassador at SUST CSE Carnival 2026
+
+- Organizer at East West University National RoboFest 2026
+- Campus Ambassador and Participant at 1st Bangladesh Formula Student and Automotive Engineering Summit 2026 by Mist Blitz 🏎️🏁
+
 <h2 align="left">Connect with me:
 </h2>
 
@@ -143,8 +149,6 @@
 <p align="left">           
  <a href=><img src="https://github.com/Kazi-Nazmus-Shakib/Kazi-Nazmus-Shakib/blob/main/Images/AWS%20Logo.png" width="40" height="50"/></a> 
  <a href=><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40"/></a>
- <a href=><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/digitalocean/digitalocean-original-wordmark.svg" width="40" height="40"/></a>
- <a href=><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg"width="40" height="40"/></a>
 </p>
 
 
