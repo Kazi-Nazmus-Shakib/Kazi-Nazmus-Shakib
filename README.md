@@ -69,7 +69,6 @@
 
 - Campus Lead at **Cursor**
 - Campus Crew at **HackerRank**
-- Student Expert at **Postman API**
 - Student Developer at **Nvidia 6G Developer Program**
 - Senior General Member at **East West University Computer Programming Club (EWUCoPC)**
 - CTF Player and Senior General Member at **East West University Cyber Security Club (EWUCSC)**
@@ -77,6 +76,7 @@
 - Student Member at **Association for Computing Machinery (ACM)**
 - Student Member at **IEEE Computer Society, IEEE EWU Student Branch**
 - Student Member at **IEEE Robotics and Automation Society, IEEE EWU Student Branch**
+<!---- Student Expert at **Postman API**-->
 <!--- Campus Ambassador at **PUBG Mobile Bangladesh***-->
 
 <h2 align="left">Honours and Acheivements🏆🏅</h2>
