@@ -27,34 +27,25 @@
 
 
 - Student Developer at **Nvidia 6G Developer Program**
-- Member at **GitHub Social Club**
-- Student Member at **Google Developer Student Club**
-- Student Member at **AWS Student Builder Group BRAC University** 
-- Student Member at **Association for Computing Machinery (ACM)**
+
 
 
 - Senior General Member at **East West University Computer Programming Club (EWUCoPC)**
 - CTF Player and Senior General Member at **East West University Cyber Security Club (EWUCSC)**
 - Fire Fighter robot, RoboSoccer team member and Event Organizer at **East West University Robotics Club (EWURC)**
-
+- Student Member at **Association for Computing Machinery (ACM)**
 - Student Member at **IEEE Computer Society, IEEE EWU Student Branch**
 - Student Member at **IEEE Robotics and Automation Society, IEEE EWU Student Branch**
-- General Member at **East West University Esports Community (EWUESPC)**
+
 
 
 
 <h2 align="left">Honours and Acheivements🏆🏅</h2>
 
 - Got **2nd place (Team name- Astro STAR'S)** for Space Leadership Program - NASA DAY 2026 conducted in East West University, Himalayan Space Center and Robotech Valley  
-- BUET CSE Fest 2026
-  <br>(Game Jam,CTF,IUPC)
 
-  
-  
 
-- East West University National RoboFest 2025 (CTF)
 -  East West University Intra-University Programming Contest Summer-2025 (Freshman Catagory)
-- East West University Cybersecurity Club presents Capture The Flag (CTF) -Fall 2025
 - East West University (EWU) Science unit admission test Summer-2025
   <br>(Ranked in the top **10**, got selected for **EWU CSE**)
 
@@ -71,8 +62,6 @@
 
 - Organizer at East West University National RoboFest 2026
 - Campus Ambassador and Participant at 1st Bangladesh Formula Student and Automotive Engineering Summit 2026 by Mist Blitz 🏎️🏁
-- Campus Ambassador at IUT 12th ICT Fest 2026
-- Campus Ambassador at GREEN GENESIS 2026
 
 
 
