@@ -33,9 +33,6 @@
 
 
 
-
-
-
  <h2 align="left">About me <img src="https://github.com/Kazi-Nazmus-Shakib/Kazi-Nazmus-Shakib/blob/main/Logo%201.gif" width="100">
  </h2>
 
@@ -103,12 +100,13 @@
   <br>(Ranked **302**, got selected for **IUT CSE**)
   
 
-<h2 align="left">Events & Meetups </h2>
+<!--<h2 align="left">Events & Meetups </h2>
 
 - Campus Ambassador at SUST CSE Carnival 2026
 
 - Organizer at East West University National RoboFest 2026
-- Campus Ambassador and Participant at 1st Bangladesh Formula Student and Automotive Engineering Summit 2026 by Mist Blitz 🏎️🏁
+- Campus Ambassador and Participant at 1st Bangladesh Formula Student and Automotive Engineering Summit 2026 by Mist Blitz 🏎️🏁-->
+
 
 <h2 align="left">Connect with me:
 </h2>
