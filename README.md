@@ -107,10 +107,11 @@
 </h2>
 
 <p align="left">
-<a href="https://www.linkedin.com/in/kazinazmusshakib21/"><img src="https://github.com/Kazi-Nazmus-Shakib/Kazi-Nazmus-Shakib/blob/main/Images/LinkedIn%20Logo.png" width="40" height="40" ></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/kazinazmusshakib21/"><img src="https://github.com/Kazi-Nazmus-Shakib/Kazi-Nazmus-Shakib/blob/main/Images/LinkedIn%20Logo.png" width="40" height="40" ></a>
+<a href="https://www.x.com/NazmusShakib115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/twitter/twitter-original.svg"  width="40" height="40"/></a>
 <a href="https://www.instagram.com/nazmus_shakib115?igsh=MXg2ajI5NG81Y2MxNw=="><img src="https://github.com/Kazi-Nazmus-Shakib/Kazi-Nazmus-Shakib/blob/main/Images/Instagram%20Logo.png" width="40" height="40" ></a>&nbsp;&nbsp;
 <a href="https://g.dev/Kazi-Nazmus-Shakib"><img  src= "https://github.com/Kazi-Nazmus-Shakib/Kazi-Nazmus-Shakib/blob/main/Images/Google%20Developers%20Logo%201.png" width="180" height="60"></a>&nbsp;&nbsp; 
-
+       
  <p align="right">  <img src="https://github.com/Kazi-Nazmus-Shakib/Kazi-Nazmus-Shakib/blob/main/Images/life_balance.gif" alt="side Image" width="200" height="200"> <i>(Work Life Balance)</i></a>
 
 </p>
@@ -222,7 +223,6 @@
 <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Kazi-Nazmus-Shakib&theme=algolia" alt="Kazi-Nazmus-Shakib" /></a>
 </p>
 
-[![GitIQ Player Card](https://gitiq.vercel.app/api/card/Kazi-Nazmus-Shakib?type=player)](https://gitiq.vercel.app/player-card/Kazi-Nazmus-Shakib)
 
 [![An image of @kazinazmusshakib's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/kazinazmusshakib)](https://holopin.io/@kazinazmusshakib)
 
