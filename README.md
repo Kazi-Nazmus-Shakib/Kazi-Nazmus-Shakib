@@ -37,24 +37,23 @@
  </h2>
 
 - 🧑🏻‍💻 Love Programming and Gaming 🎮🕹️
-- 💬 Ask me about **Java & Cloud DevOps**
+<!--- - 💬 Ask me about **Java & Cloud DevOps**-->
 
    
   
 - 🌐 **Open Source Contributor** — Contributing to public repositories because great things rarely happen in hiding. Let's make something unforgettable 🌃
 - 🌊📚 I'm a passionate learner who's always willing to learn and work across technologies and domains. 
 - 🌱 I'm on track to learn more about Artificial Intelligence, Machine Learning, Cloud Computing, Game Development and Robotics.
-- 🏎️🏁 **Passionate about Formula Student & Automotive Engineering** ⚙️🚗 — Continuously expanding my knowledge of **Formula Student engineering**, race car development, and motorsport technologies. Knowledgeable in the fundamentals of Formula Student vehicle development, IC engine concepts, Thermodynamics🌡️, Heat Transfer, Combustion Fundamentals, Powertrain & Drivetrain Systems ⚙️, Transmission Basics 🔧, Vehicle Dynamics 🛞, Suspension Systems, Steering Geometry, Chassis & Frame Design 🏗️, Weight Distribution ⚖️,Center of Gravity📍, Load Transfer 🔄, Tire Dynamics 🛞, Braking Systems, Aerodynamics 🌪️, Downforce & Drag Optimization 🚀, Vehicle Performance Analysis 📊, and Motorsport Engineering.
+<!--- 🏎️🏁 **Passionate about Formula Student & Automotive Engineering** ⚙️🚗 — Continuously expanding my knowledge of **Formula Student engineering**, race car development, and motorsport technologies. Knowledgeable in the fundamentals of Formula Student vehicle development, IC engine concepts, Thermodynamics🌡️, Heat Transfer, Combustion Fundamentals, Powertrain & Drivetrain Systems ⚙️, Transmission Basics 🔧, Vehicle Dynamics 🛞, Suspension Systems, Steering Geometry, Chassis & Frame Design 🏗️, Weight Distribution ⚖️,Center of Gravity📍, Load Transfer 🔄, Tire Dynamics 🛞, Braking Systems, Aerodynamics 🌪️, Downforce & Drag Optimization 🚀, Vehicle Performance Analysis 📊, and Motorsport Engineering.
  <br>💻 Combining my passion for  automotive engineering with my background in Computer Science and Engineering 🔩, I explore the intersection of engineering systems, software, and data-driven technologies📈. Developing knowledge in Data Analytics📉, Performance Data Analysis 📊, Engineering Data Visualization, System Design 🧩, Control Systems 🎛️, Embedded Systems, Automation, and intelligent vehicle technologies while strengthening my skills in analytical problem-solving, systems thinking, engineering mathematics 🧮, technical analysis 🔍, design optimization ⚙️, data-driven decision making 📈, and software development 💻 for innovative automotives Engineering �🏁
 
-  <br> 😏⚙️ *Building machines is straightforward. Convincing physics, code, and hardware to work together without chaos... that's where the engineering begins. Speed is just the outcome. Convincing the machine to respect the laws of physics... that's where the obsession starts.* 🏎️🏁
+  <br> 😏⚙️ *Building machines is straightforward. Convincing physics, code, and hardware to work together without chaos... that's where the engineering begins. Speed is just the outcome. Convincing the machine to respect the laws of physics... that's where the obsession starts.* 🏎️🏁-->
 
 - 🧑🏻‍🚀🚀 **Passionate about Rocket Engineering** 🌌🛰️ — Exploring aerospace engineering through hands-on experience in designing 📝, constructing 🛠️, and launching 🚀 **four model rockets**. 🚀🛰️ Experienced in rocket construction ⚙️, launch operations 🎯, engineering calculations 📐➗, rocket mathematics 🧮, trajectory 📈 and stability analysis 📊, flight dynamics 🌍, mission planning 🗺️, basic project cost estimation 💰📋 and budgeting 📑, and the fundamentals of aerospace engineering 🌌🛰️, while continuously pursuing my dream of building rockets 🚀✨🌠.
-  
-  <br> 💭 *Designing rockets is easy. Convincing them to come back in one piece... that's where the engineering begins.* 😏🚀
+   <br> 💭 *Designing rockets is easy. Convincing them to come back in one piece... that's where the engineering begins.* 😏🚀
 - 💡 Future Goals: To continuously learn, innovate, explore new technologies and leverage them to solve real-life problems ✨, bringing new ideas to life through technology.
-- ✍️ In my free time, I listen to music 🎵🎧, watch football matches ⚽🥅, Formula 1 🏎️🏁 and Sci-Fi movies 🍿🎬,🏎️ Karting is one of my favourite hobbies.
-- 🥸🫣 Imposter Pharmacist 🧑🏻‍🔬🥽 — trust me, I’ve walked out of worse experiments ⚗️🧪💀
+- ✍️ In my free time, I listen to music 🎵🎧, watch football matches ⚽🥅, Formula 1 🏎️🏁 and Sci-Fi movies (Specially MCU) 🍿🎬,🏎️ Karting is one of my favourite hobbies.
+<!---- 🥸🫣 Imposter Pharmacist 🧑🏻‍🔬🥽 — trust me, I’ve walked out of worse experiments ⚗️🧪💀-->
 
 
 - 💼 I’m looking to collaborate on Projects and Research.
@@ -71,19 +70,14 @@
 - Campus Lead at **Cursor**
 - Campus Crew at **HackerRank**
 - Student Expert at **Postman API**
-- Campus Ambassador at **PUBG Mobile Bangladesh**
-
-
 - Student Developer at **Nvidia 6G Developer Program**
-
-
-
 - Senior General Member at **East West University Computer Programming Club (EWUCoPC)**
 - CTF Player and Senior General Member at **East West University Cyber Security Club (EWUCSC)**
 - Fire Fighter robot, RoboSoccer team member and Event Organizer at **East West University Robotics Club (EWURC)**
 - Student Member at **Association for Computing Machinery (ACM)**
 - Student Member at **IEEE Computer Society, IEEE EWU Student Branch**
 - Student Member at **IEEE Robotics and Automation Society, IEEE EWU Student Branch**
+<!--- Campus Ambassador at **PUBG Mobile Bangladesh***-->
 
 <h2 align="left">Honours and Acheivements🏆🏅</h2>
 
