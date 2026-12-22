@@ -70,8 +70,9 @@
 - Campus Lead at **Cursor**
 - Campus Crew at **HackerRank**
 - Student Developer at **Nvidia 6G Developer Program**
-- Senior General Member at **East West University Computer Programming Club (EWUCoPC)**
 - CTF Player and Senior General Member at **East West University Cyber Security Club (EWUCSC)**
+- Senior General Member at **East West University Computer Programming Club (EWUCoPC)**
+
 - Fire Fighter robot, RoboSoccer team member and Event Organizer at **East West University Robotics Club (EWURC)**
 - Student Member at **Association for Computing Machinery (ACM)**
 - Student Member at **IEEE Computer Society, IEEE EWU Student Branch**
