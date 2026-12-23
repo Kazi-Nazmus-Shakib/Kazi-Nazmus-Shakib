@@ -2,8 +2,7 @@
 
 # Kazi Nazmus Shakib
 
-**Aspiring Software Engineer**
-
+**Aspiring Software Engineer | Aspiring SOC Analyst | Blue Teamer**
 </div>
 
 
